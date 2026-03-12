@@ -20,7 +20,7 @@ Je possède des bases en **C** et **Python**. Je progresse actuellement via **Tr
 
 ---
 
-## Projets (sélection)
+## Projets
 - **[À venir] Log Analyzer (SSH / auth.log)** — Python  
   Détection d’IP suspectes, stats, export CSV/JSON, rapport simple.
 - **[À venir] Mini Dashboard** — HTML/CSS  
@@ -28,7 +28,7 @@ Je possède des bases en **C** et **Python**. Je progresse actuellement via **Tr
 
 ---
 
-## TryHackMe (apprentissage)
+## TryHackMe
 - Parcours en cours : Linux / Web / Réseau / bases sécurité
 - Je documente ce que j’apprends (méthode, commandes, prévention) plutôt que des solutions ���pas à pas”.
 
