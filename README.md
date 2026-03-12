@@ -13,7 +13,7 @@ Je possède des bases en **C** et **Python**. Je progresse actuellement via **Tr
 ---
 
 ## Compétences (en cours de consolidation)
-- **Langages** : Python, C, bases HTML/CSS
+- **Langages** : Python, C, HTML/CSS, SQL
 - **Outils** : Git / GitHub, terminal Linux
 - **Sécurité (débutant)** : fondamentaux réseau, reconnaissance, analyse de logs, bonnes pratiques
 - **Formation** : projets réalisés en formation (voir dépôts épinglés)
@@ -21,8 +21,6 @@ Je possède des bases en **C** et **Python**. Je progresse actuellement via **Tr
 ---
 
 ## Projets (sélection)
-> Je vais ajouter ici mes projets personnels au fur et à mesure (cyber & dev).
-
 - **[À venir] Log Analyzer (SSH / auth.log)** — Python  
   Détection d’IP suspectes, stats, export CSV/JSON, rapport simple.
 - **[À venir] Mini Dashboard** — HTML/CSS  
@@ -37,7 +35,7 @@ Je possède des bases en **C** et **Python**. Je progresse actuellement via **Tr
 ---
 
 ## Me contacter
-- LinkedIn : (https://www.linkedin.com/in/gabriel-merliere)
+- LinkedIn : https://www.linkedin.com/in/gabriel-merliere
 - Email : GMpro31@outlook.fr
 - Localisation : Toulouse
 
