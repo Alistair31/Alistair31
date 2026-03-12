@@ -1,7 +1,7 @@
 # Alistair31
 
 Étudiant en formation, je recherche une **alternance à partir de septembre 2026** en **cybersécurité (priorité)** ou **développement fullstack**.  
-Bases en **C** et **Python**. Je progresse actuellement via **TryHackMe** et des projets personnels.
+Je possède des bases en **C** et **Python**. Je progresse actuellement via **TryHackMe** et des projets personnels.
 
 ---
 
@@ -37,9 +37,9 @@ Bases en **C** et **Python**. Je progresse actuellement via **TryHackMe** et des
 ---
 
 ## Me contacter
-- LinkedIn : (à ajouter)
-- Email : (à ajouter)
-- Localisation : (à ajouter)
+- LinkedIn : (https://www.linkedin.com/in/gabriel-merliere)
+- Email : GMpro31@outlook.fr
+- Localisation : Toulouse
 
 ---
 
@@ -47,4 +47,4 @@ Bases en **C** et **Python**. Je progresse actuellement via **TryHackMe** et des
 - Python plus avancé (tests, structure de projet, packaging)
 - Réseau : TCP/IP, DNS, HTTP, analyse avec Wireshark
 - Logs & détection : règles simples, IOC, triage
-- Bases web : HTML/CSS + notions JS (si besoin)
+- Bases web : HTML/CSS + notions JS
