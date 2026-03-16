@@ -1,48 +1,47 @@
-# Alistair31
+Alistair31
+I am a student currently in training, looking for a work-study position starting September 2026 in cybersecurity (priority) or full‑stack development.
+I have foundational knowledge in C and Python, and I’m actively improving my skills through TryHackMe and personal projects.
 
-Étudiant en formation, je recherche une **alternance à partir de septembre 2026** en **cybersécurité (priorité)** ou **développement fullstack**.  
-Je possède des bases en **C** et **Python**. Je progresse actuellement via **TryHackMe** et des projets personnels.
+Objective
+🎯 Work-study — September 2026
 
----
+Focus areas: Cybersecurity (SOC / Blue Team / Junior Pentest), Full‑stack (Python backend)
 
-## Objectif
-- 🎯 **Alternance — Septembre 2026**
-- Axes : **Cybersécurité (SOC / Blue Team / Pentest junior)**, **Fullstack (backend Python)**
-- Environnements : **Linux** (prioritaire), **Windows**
+Environments: Linux (primary), Windows
 
----
+Skills (currently being strengthened)
+Languages: Python, C, HTML/CSS, SQL
 
-## Compétences (en cours de consolidation)
-- **Langages** : Python, C, HTML/CSS, SQL
-- **Outils** : Git / GitHub, terminal Linux
-- **Sécurité (débutant)** : fondamentaux réseau, reconnaissance, analyse de logs, bonnes pratiques
-- **Formation** : projets réalisés en formation (voir dépôts épinglés)
+Tools: Git / GitHub, Linux terminal
 
----
+Security (beginner): network fundamentals, reconnaissance, log analysis, security best practices
 
-## Projets
-- **[À venir] Log Analyzer (SSH / auth.log)** — Python  
-  Détection d’IP suspectes, stats, export CSV/JSON, rapport simple.
-- **[À venir] Mini Dashboard** — HTML/CSS  
-  Interface pour visualiser des résultats (ex: stats d’analyse de logs).
+Training: projects completed during my studies (see pinned repositories)
 
----
+Projects
+[Upcoming] Log Analyzer (SSH / auth.log) — Python
+Suspicious IP detection, statistics, CSV/JSON export, simple reporting.
 
-## TryHackMe
-- Parcours en cours : Linux / Web / Réseau / bases sécurité
-- Je documente ce que j’apprends (méthode, commandes, prévention) plutôt que des solutions ���pas à pas”.
+[Upcoming] Mini Dashboard — HTML/CSS
+Interface to visualize results (e.g., log analysis statistics).
 
----
+TryHackMe
+Ongoing learning paths: Linux / Web / Networking / Security basics
 
-## Me contacter
-- LinkedIn : https://www.linkedin.com/in/gabriel-merliere
-- Email : GMpro31@outlook.fr
-- Localisation : Toulouse
+I document what I learn (methods, commands, prevention tips) rather than producing “step‑by‑step” solutions.
 
----
+Contact
+LinkedIn: https://www.linkedin.com/in/gabriel-merliere
 
-## Ce que je cherche à apprendre ensuite
-- Python plus avancé (tests, structure de projet, packaging)
-- Réseau : TCP/IP, DNS, HTTP, analyse avec Wireshark
-- Logs & détection : règles simples, IOC, triage
-- Bases web : HTML/CSS + notions JS
+Email: GMpro31@outlook.fr
+
+Location: Toulouse
+
+What I aim to learn next
+Advanced Python (testing, project structure, packaging)
+
+Networking: TCP/IP, DNS, HTTP, Wireshark analysis
+
+Logs & detection: simple rules, IOC, triage
+
+
