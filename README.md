@@ -1,4 +1,4 @@
-# Alistair31
+# Gabriel MERLIERE
 
 Student currently in training, I am looking for a **work‑study position starting September 2026** in **cybersecurity (priority)** or **full‑stack development**.  
 I have basic knowledge of **C** and **Python**. I am currently progressing through **TryHackMe** and personal projects.
